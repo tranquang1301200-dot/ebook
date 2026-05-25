@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>36 Kế Mở Đầu Video Viral - Bí Thuật Giữ Chân Người Xem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(90deg, #ff4b2b, #ff416c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-viral { background: linear-gradient(135deg, #ff4b2b 0%, #ff416c 100%); }
+        .animate-pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .7; }
+        }
+        .sticky-cta {
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+        }
+        /* Live Notification Styles */
+        .live-notif {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.02);
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 60;
+            max-width: 320px;
+            width: calc(100% - 40px);
+            border-left: 4px solid #ff4b2b;
+            transform: translateX(-100%);
+            transition: transform 0.3s ease-in-out;
+            pointer-events: none;
+        }
+        .live-notif.show {
+            transform: translateX(0);
+        }
+        .live-notif-avatar {
+            background: linear-gradient(135deg, #ff4b2b, #ff416c);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        .live-notif-content {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        .live-notif-content strong {
+            color: #ff4b2b;
+            font-weight: 700;
+        }
+        .live-notif-time {
+            font-size: 10px;
+            color: #94a3b8;
+            margin-top: 4px;
+        }
+        @media (max-width: 640px) {
+            .live-notif {
+                bottom: 80px;
+                left: 10px;
+                right: 10px;
+                width: auto;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Top Urgency Bar -->
+    <div class="bg-red-600 text-white py-2 px-4 text-center text-sm font-bold sticky top-0 z-50">
+        🔥 Ưu đãi giảm giá 60% sẽ kết thúc sau: <span id="timer" class="font-mono ml-1">15:00</span>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden bg-white pt-12 pb-20 lg:pt-24 lg:pb-32">
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-red-100 text-red-600 text-xs md:text-sm font-semibold mb-6 uppercase tracking-wider">Dành cho Content Creator & Seller</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
+                Đừng Để Video Của Bạn <br>
+                <span class="gradient-text">Bị Lướt Qua Trong 3 Giây Đầu!</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-3xl mx-auto leading-relaxed">
+                Bạn quay dựng cực khổ, nội dung rất hay, nhưng người xem lại <b>lướt qua</b> vì mở đầu quá nhàm chán? <br class="hidden md:block">
+                Sở hữu ngay hệ thống <b>36 Kế Mở Đầu Video Viral</b> để "khóa chặt" sự chú ý của người xem ngay lập tức.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#pricing" class="bg-viral text-white px-8 py-4 rounded-2xl font-bold text-lg hover:scale-105 transition-transform shadow-lg shadow-red-200 animate-pulse-slow">
+                    Nhận Ebook Ngay Bây Giờ
+                </a>
+                <a href="#details" class="bg-white border border-slate-200 text-slate-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-slate-50 transition-colors">
+                    Xem chi tiết 36 kế
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pain Section -->
+    <section class="py-16 bg-slate-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Có Phải Bạn Đang Gặp Tình Trạng Này?</h2>
+                <div class="w-20 h-1 bg-red-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 text-center">
+                    <div class="text-4xl mb-4">😫</div>
+                    <h3 class="text-xl font-bold mb-2">Quay dựng 5 tiếng...</h3>
+                    <p class="text-slate-600">Nhưng video chỉ đạt vài trăm view vì không ai xem quá 3 giây.</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 text-center">
+                    <div class="text-4xl mb-4">🤯</div>
+                    <h3 class="text-xl font-bold mb-2">Bí ý tưởng mở đầu...</h3>
+                    <p class="text-slate-600">Luôn bắt đầu bằng "Chào mọi người...", khiến video cực kỳ nhàm chán.</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200 text-center">
+                    <div class="text-4xl mb-4">📉</div>
+                    <h3 class="text-xl font-bold mb-2">Tỷ lệ giữ chân thấp...</h3>
+                    <p class="text-slate-600">Biểu đồ giữ chân người xem tụt dốc không phanh ngay từ giây thứ 2.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authority Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Tại sao hệ thống này lại hiệu quả?</h2>
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    Thay vì dạy bạn cách "sáng tạo" ngẫu nhiên, tôi đã <b>phân tích hàng ngàn video triệu view</b> trên TikTok, Reels và Shorts để tìm ra những <b>mẫu số chung</b>.
+                    <br><br>
+                    Kết quả là một hệ thống dựa trên tâm lý học hành vi: hiểu rõ động lực của người xem để tạo ra những "điểm dừng" không thể cưỡng lại. Bạn không cần là một thiên tài sáng tạo, bạn chỉ cần áp dụng đúng <b>công thức</b>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="details" class="py-16 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <div class="bg-viral w-16 h-16 rounded-2xl flex items-center justify-center text-white text-3xl font-bold mb-6">✓</div>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 leading-tight">
+                        Hệ Thống 36 Kế Mở Đầu <br>
+                        <span class="text-red-600">"Thôi Miên" Người Xem</span>
+                    </h2>
+                    <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Tôi đã đóng gói toàn bộ <b>36 công thức mở đầu video</b> đã được chứng minh là viral. Không lý thuyết suông, mỗi kế bao gồm:
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✔</span>
+                            <span><b>Động lực người xem:</b> Hiểu tại sao họ lại dừng lại xem video của bạn.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✔</span>
+                            <span><b>Mẫu mở đầu:</b> Các cấu trúc câu "vàng" để áp dụng ngay.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">✔</span>
+                            <span><b>Ví dụ thực tế:</b> Những câu nói cụ thể cho từng ngách (Chứng khoán, Makeup, Kinh doanh...).</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="bg-slate-200 rounded-3xl p-4 shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <div class="bg-white rounded-2xl p-6 shadow-inner">
+                            <div class="flex justify-between items-center mb-6">
+                                <div class="h-4 w-24 bg-slate-200 rounded"></div>
+                                <div class="h-4 w-12 bg-slate-200 rounded"></div>
+                            </div>
+                            <div class="space-y-4">
+                                <div class="h-8 w-3/4 bg-red-100 rounded font-bold text-red-600 p-2 text-sm">Kế 1: Xác định tệp người xem</div>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                </div>
+                                <div class="h-8 w-full bg-red-100 rounded font-bold text-red-600 p-2 text-sm">Kế 6: Đánh vào nỗi đau</div>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                </div>
+                                <div class="h-8 w-full bg-red-100 rounded font-bold text-red-600 p-2 text-sm">Kế 12: Tiết lộ bí mật</div>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                    <div class="h-12 bg-slate-100 rounded"></div>
+                                </div>
+                            </div>
+                            <div class="mt-8 pt-4 border-t text-center text-xs text-slate-400">
+                                TRÍCH ĐOẠN NỘI DUNG EBOOK 36 KẾ VIRAL
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Preview Section -->
+    <section class="py-16 bg-slate-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Một Vài "Vũ Khí" Bạn Sẽ Sở Hữu</h2>
+                <p class="text-slate-400">Ví dụ về các kế giúp thay đổi hoàn toàn lượt view của bạn</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 hover:border-red-500 transition">
+                    <div class="text-red-500 font-bold mb-2">Kế #6: Đánh nỗi đau</div>
+                    <p class="text-sm text-slate-300 italic">"Nếu bạn muốn PTTM nhưng ko đủ kinh phí, vậy làm gì để ít tiền với ít rủi ro nhất...?"</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 hover:border-red-500 transition">
+                    <div class="text-red-500 font-bold mb-2">Kế #12: Tiết lộ bí mật</div>
+                    <p class="text-sm text-slate-300 italic">"Tôi đã làm trong ngành thời trang 5 năm, và đây là bí mật không ai nói với bạn..."</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 hover:border-red-500 transition">
+                    <div class="text-red-500 font-bold mb-2">Kế #13: Học nhanh</div>
+                    <p class="text-sm text-slate-300 italic">"Trong 5 giây điều khiển một người. 1 phút hiểu rõ một người..."</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-800 border border-slate-700 hover:border-red-500 transition">
+                    <div class="text-red-500 font-bold mb-2">Kế #15: Con số cực đoan</div>
+                    <p class="text-sm text-slate-300 italic">"99% mọi người đều không biết điều này về...!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Stack (Bonus) Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Đừng Chỉ Nhận Ebook, <span class="text-red-600">Hãy Nhận Toàn Bộ Combo</span></h2>
+                <p class="text-lg text-slate-600">Khi sở hữu hệ thống 36 Kế Viral hôm nay, bạn sẽ nhận được 3 quà tặng độc quyền:</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white px-3 py-1 text-xs font-bold rounded-bl-lg uppercase">Miễn Phí</div>
+                    <div class="text-3xl mb-4">✅</div>
+                    <h3 class="text-xl font-bold mb-2">Checklist "3 Giây Vàng"</h3>
+                    <p class="text-slate-600">Bảng kiểm 10 điểm bắt buộc phải có trong 3 giây đầu tiên để đảm bảo video không bị lướt qua.</p>
+                </div>
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white px-3 py-1 text-xs font-bold rounded-bl-lg uppercase">Miễn Phí</div>
+                    <div class="text-3xl mb-4">🧲</div>
+                    <h3 class="text-xl font-bold mb-2">50 Từ Khóa Thôi Miên</h3>
+                    <p class="text-slate-600">Danh sách những từ ngữ kích thích tò mò mạnh mẽ nhất, giúp tăng tỷ lệ CTR cho video ngắn.</p>
+                </div>
+                <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white px-3 py-1 text-xs font-bold rounded-bl-lg uppercase">Miễn Phí</div>
+                    <div class="text-3xl mb-4">📝</div>
+                    <h3 class="text-xl font-bold mb-2">Template Kịch Bản 60s</h3>
+                    <p class="text-slate-600">Khung kịch bản chuẩn: Mở đầu thu hút → Nội dung chính → Kêu gọi hành động (CTA) chuyển đổi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="py-16 bg-slate-100">
+        <div class="container mx-auto px-4 text-center">
+            <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-3xl shadow-xl border-2 border-red-100">
+                <div class="text-5xl mb-6">🛡️</div>
+                <h2 class="text-2xl md:text-3xl font-bold mb-4">Cam Kết Hiệu Quả 100%</h2>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Tôi tin tưởng tuyệt đối vào hệ thống này vì nó dựa trên dữ liệu thực tế. Nếu bạn áp dụng đúng các kế trong Ebook vào video của mình mà <b>không thấy tỷ lệ giữ chân người xem tăng lên</b>, tôi sẽ hỗ trợ bạn 1-1 để tối ưu lại kịch bản cho đến khi bạn đạt được kết quả.
+                </p>
+                <p class="font-bold text-red-600">Rủi ro bằng 0 - Chỉ có kết quả!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">Sở Hữu Toàn Bộ Hệ Thống Ngay Hôm Nay</h2>
+            <p class="text-lg text-slate-600 mb-12">Ngừng lãng phí thời gian quay dựng mà không ai xem. Hãy bắt đầu viral từ video tiếp theo.</p>
+
+            <div class="max-w-md mx-auto bg-white rounded-3xl border-4 border-red-500 p-8 shadow-2xl relative">
+                <div class="absolute -top-5 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-4 py-1 rounded-full text-sm font-bold">
+                    ƯU ĐÃI GIỚI HẠN
+                </div>
+                <div class="mb-8">
+                    <span class="text-slate-400 line-through text-2xl">199.000đ</span>
+                    <div class="text-6xl font-black text-slate-900 mt-2">15.000đ</div>
+                    <p class="text-slate-500 mt-2 italic">Thanh toán một lần - Sở hữu mãi mãi</p>
+                </div>
+
+                <!-- SePay Payment Section -->
+                <div class="bg-slate-50 p-6 rounded-2xl mb-8 border border-slate-100">
+                    <p class="text-sm font-semibold text-slate-600 mb-4 text-left uppercase">Quét mã QR để nhận Ebook tự động:</p>
+                    <div class="flex justify-center">
+                        <img src="https://my.sepay.vn/qr?bank=vcb&acc=123456789&amount=15000&des=EBOOK15K"
+                             alt="Thanh toán VietQR"
+                             class="w-48 h-48 shadow-md rounded-lg">
+                    </div>
+                    <p class="text-xs text-slate-400 mt-4 text-center">Hệ thống sẽ tự động gửi link Ebook qua Email/Zalo sau khi thanh toán thành công</p>
+                </div>
+
+                <a href="#" class="block w-full bg-viral text-white py-4 rounded-xl font-bold text-xl hover:opacity-90 transition-opacity shadow-lg">
+                    Tôi Đã Thanh Toán!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-md z-50 md:hidden sticky-cta border-t border-slate-200">
+        <a href="#pricing" class="block w-full bg-viral text-white py-4 rounded-2xl font-bold text-center text-lg shadow-xl">
+            Nhận Ưu Đãi 199K Ngay 🚀
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-slate-50 border-t border-slate-200">
+        <div class="container mx-auto px-4 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 Hệ Thống 36 Kế Mở Đầu Video Viral. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Live Notification Container -->
+    <div id="live-notif" class="live-notif">
+        <div id="notif-avatar" class="live-notif-avatar">T</div>
+        <div class="live-notif-content">
+            <div id="notif-text"><strong>Thanh Hà</strong> vừa đặt mua Ebook 📦</div>
+            <div id="notif-time" class="live-notif-time">vài giây trước</div>
+        </div>
+    </div>
+
+    <script>
+        // Countdown Timer Logic
+        function startTimer(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+
+                display.textContent = minutes + ":" + seconds;
+
+                if (--timer < 0) {
+                    timer = duration; // Reset timer
+                }
+            }, 1000);
+        }
+
+        // Live Notification Logic
+        const customers = [
+            { name: "Thanh Hà", city: "TP.HCM" },
+            { name: "Minh Quân", city: "Hà Nội" },
+            { name: "Thu Trang", city: "Đà Nẵng" },
+            { name: "Quốc Anh", city: "Cần Thơ" },
+            { name: "Bảo Ngọc", city: "Hải Phòng" },
+            { name: "Hoàng Nam", city: "Huế" },
+            { name: "Mai Anh", city: "Nam Định" },
+            { name: "Đức Huy", city: "Bình Dương" },
+            { name: "Khánh Linh", city: "Đồng Nai" },
+            { name: "Tuấn Kiệt", city: "Long An" }
+        ];
+
+        const times = ["vài giây trước", "1 phút trước", "2 phút trước", "vừa rồi"];
+
+        function showNotification() {
+            const notif = document.getElementById('live-notif');
+            const text = document.getElementById('notif-text');
+            const time = document.getElementById('notif-time');
+            const avatar = document.getElementById('notif-avatar');
+
+            const customer = customers[Math.floor(Math.random() * customers.length)];
+            const randomTime = times[Math.floor(Math.random() * times.length)];
+
+            text.innerHTML = `<strong>${customer.name} • ${customer.city}</strong> vừa đặt mua Ebook 📦`;
+            time.innerText = randomTime;
+            avatar.innerText = customer.name.charAt(0).toUpperCase();
+
+            notif.classList.add('show');
+
+            setTimeout(() => {
+                notif.classList.remove('show');
+            }, 5000);
+        }
+
+        window.onload = function () {
+            // Timer
+            var fifteenMinutes = 60 * 15,
+                display = document.querySelector('#timer');
+            startTimer(fifteenMinutes, display);
+
+            // Initial notification after 3s
+            setTimeout(showNotification, 3000);
+
+            // Loop notifications every 10-20s
+            setInterval(() => {
+                const randomDelay = Math.floor(Math.random() * 10000) + 10000;
+                setTimeout(showNotification, randomDelay);
+            }, 15000);
+        };
+    </script>
+</body>
+</html>
