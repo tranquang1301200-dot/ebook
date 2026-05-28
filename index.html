@@ -275,27 +275,94 @@
                 </div>
                 <div class="mb-8">
                     <span class="text-slate-400 line-through text-2xl">199.000đ</span>
-                    <div class="text-6xl font-black text-slate-900 mt-2">15.000đ</div>
+                    <div class="text-6xl font-black text-slate-900 mt-2">39.000đ</div>
                     <p class="text-slate-500 mt-2 italic">Thanh toán một lần - Sở hữu mãi mãi</p>
                 </div>
 
-                <!-- SePay Payment Section -->
-                <div class="bg-slate-50 p-6 rounded-2xl mb-8 border border-slate-100">
-                    <p class="text-sm font-semibold text-slate-600 mb-4 text-left uppercase">Quét mã QR để nhận Ebook tự động:</p>
-                    <div class="flex justify-center">
-                        <img src="https://img.vietqr.io/image/MB-83739523258086-compact2.jpg?amount=15000&addInfo=EBOOK15K"
-                             alt="Thanh toán VietQR"
-                             class="w-48 h-48 shadow-md rounded-lg">
-                    </div>
-                    <p class="text-xs text-slate-400 mt-4 text-center">Hệ thống sẽ tự động gửi link Ebook qua Email/Zalo sau khi thanh toán thành công</p>
-                </div>
-
-                <a href="#" class="block w-full bg-viral text-white py-4 rounded-xl font-bold text-xl hover:opacity-90 transition-opacity shadow-lg">
-                    Tôi Đã Thanh Toán!
-                </a>
+                <button onclick="openPaymentForm()" class="block w-full bg-viral text-white py-4 rounded-xl font-bold text-xl hover:opacity-90 transition-opacity shadow-lg">
+                    Tôi Muốn Nhận Ebook!
+                </button>
             </div>
         </div>
     </section>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-300">
+            <div class="bg-viral p-6 text-white text-center">
+                <h3 class="text-2xl font-bold">Thông Tin Nhận Ebook</h3>
+                <p class="text-red-100 text-sm">Vui lòng nhập đúng email để hệ thống gửi file tự động</p>
+            </div>
+            <form id="lead-form" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Họ và Tên</label>
+                    <input type="text" id="customer-name" required placeholder="Ví dụ: Nguyễn Văn A"
+                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Số điện thoại</label>
+                    <input type="tel" id="customer-phone" required placeholder="Ví dụ: 0912345678"
+                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none transition">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Địa chỉ Email</label>
+                    <input type="email" id="customer-email" required placeholder="example@gmail.com"
+                           class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-red-500 focus:ring-2 focus:ring-red-200 outline-none transition">
+                </div>
+                <button type="submit" id="submit-btn" class="w-full bg-viral text-white py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-opacity shadow-lg">
+                    <span id="btn-text">Tiếp Tục Thanh Toán →</span>
+                </button>
+                <button type="button" onclick="closePaymentForm()" class="w-full text-slate-400 text-sm font-medium py-2 hover:text-slate-600 transition">
+                    Hủy bỏ
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- QR Payment Section -->
+    <div id="qr-section" class="fixed inset-0 z-[110] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl p-8 text-center animate-in slide-in-from-bottom duration-500">
+            <h3 class="text-2xl font-bold mb-2">Quét Mã Để Thanh Toán</h3>
+            <p class="text-slate-500 text-sm mb-6">Vui lòng quét đúng mã QR bên dưới để hệ thống tự động gửi Ebook</p>
+
+            <div class="flex justify-center mb-6">
+                <img src="https://qr.sepay.vn/img?acc=83739523258086&bank=MBBank&amount=39000&des=EBOOK39K&template=compact"
+                     alt="Thanh toán VietQR"
+                     class="w-64 h-64 shadow-md rounded-xl">
+            </div>
+
+            <div class="bg-slate-50 p-4 rounded-2xl mb-6 border border-slate-100 text-left space-y-3">
+                <div class="flex justify-between items-center">
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Ngân hàng</span>
+                    <span class="text-sm font-bold text-slate-700">MB Bank</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Chủ TK</span>
+                    <span class="text-sm font-bold text-slate-700">TRAN SY QUANG</span>
+                </div>
+                <div class="flex justify-between items-center bg-white p-2 rounded-lg border border-slate-200">
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Số TK</span>
+                    <div class="flex items-center gap-2">
+                        <span id="acc-number" class="text-sm font-mono font-bold text-red-600">83739523258086</span>
+                        <button onclick="copyAccount()" class="p-1 hover:bg-slate-100 rounded transition" title="Copy số tài khoản">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-xs text-slate-400 uppercase font-semibold">Nội dung</span>
+                    <span id="payment-content" class="text-sm font-mono font-bold text-slate-700">EBOOK39K</span>
+                </div>
+            </div>
+
+            <button onclick="confirmPayment()" class="w-full bg-viral text-white py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-opacity shadow-lg">
+                Tôi Đã Thanh Toán!
+            </button>
+            <button onclick="closeQRSection()" class="mt-4 text-slate-400 text-sm hover:underline">Quay lại nhập thông tin</button>
+        </div>
+    </div>
 
     <!-- Sticky Mobile CTA -->
     <div class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-md z-50 md:hidden sticky-cta border-t border-slate-200">
@@ -303,21 +370,6 @@
             Nhận Ưu Đãi 15K Ngay 🚀
         </a>
     </div>
-
-    <!-- Partner Offer Section -->
-    <section class="py-16 bg-white border-t border-slate-100">
-        <div class="container mx-auto px-4 text-center">
-            <h2 class="text-2xl md:text-3xl font-bold mb-8">Ưu Đãi Đặc Biệt Dành Cho Bạn</h2>
-            <div class="max-w-5xl mx-auto">
-                <a href="#" target="_blank" class="block group">
-                    <img src="assets/mina-banner.jpg"
-                         onerror="this.src='https://placehold.co/1200x400/fce4ec/d81b60?text=Mina.vn+-+Áo+Chống+Nắng+Cho+Nàng'"
-                         alt="Mina.vn Sun-protective Clothing"
-                         class="rounded-3xl shadow-lg w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] border border-pink-100">
-                </a>
-            </div>
-        </div>
-    </section>
 
     <!-- Footer -->
     <footer class="py-12 bg-slate-50 border-t border-slate-200">
@@ -405,6 +457,99 @@
                 setTimeout(showNotification, randomDelay);
             }, 15000);
         };
+    </script>
+
+    <script>
+        function generateOrderCode() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+            let randomPart = '';
+            for (let i = 0; i < 8; i++) {
+                randomPart += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return `EBOOK39K ${randomPart}`;
+        }
+
+        // Payment Modal Logic
+        function openPaymentForm() {
+            document.getElementById('payment-modal').classList.remove('hidden');
+            document.getElementById('payment-modal').classList.add('flex');
+        }
+
+
+        function closePaymentForm() {
+            document.getElementById('payment-modal').classList.add('hidden');
+            document.getElementById('payment-modal').classList.remove('flex');
+        }
+
+        document.getElementById('lead-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const name = document.getElementById('customer-name').value;
+            const phone = document.getElementById('customer-phone').value;
+            const email = document.getElementById('customer-email').value;
+
+            // Tạo mã đơn ngẫu nhiên độc nhất
+            const orderCode = generateOrderCode();
+
+            btn.disabled = true;
+            btn.classList.add('opacity-50', 'cursor-not-allowed');
+            btnText.innerText = 'Đang xử lý...';
+
+            try {
+                // Gửi dữ liệu tới Make.com Webhook
+                const response = await fetch('https://hook.eu1.make.com/46spw6ct5raganbag9ibklo4tyi6mh9e', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name: name,
+                        email: email,
+                        phone: phone,
+                        order_code: orderCode,
+                        product: 'Ebook 36 Kế Mở Đầu Video Viral'
+                    })
+                });
+
+                if (response.ok) {
+                    console.log('Đã gửi thông tin qua Make.com thành công!');
+                }
+            } catch (error) {
+                console.error('Lỗi gửi form:', error);
+            } finally {
+                btn.disabled = false;
+                btn.classList.remove('opacity-50', 'cursor-not-allowed');
+                btnText.innerText = 'Tiếp Tục Thanh Toán →';
+            }
+
+            // Cập nhật nội dung chuyển khoản và link QR động
+            document.getElementById('payment-content').innerText = orderCode;
+            const qrImg = document.querySelector('#qr-section img');
+            qrImg.src = `https://qr.sepay.vn/img?acc=83739523258086&bank=MBBank&amount=39000&des=${encodeURIComponent(orderCode)}&template=compact`;
+
+            // Chuyển sang bước hiện mã QR thanh toán
+            closePaymentForm();
+            document.getElementById('qr-section').classList.remove('hidden');
+            document.getElementById('qr-section').classList.add('flex');
+        });
+
+        function closeQRSection() {
+            document.getElementById('qr-section').classList.add('hidden');
+            document.getElementById('qr-section').classList.remove('flex');
+            openPaymentForm();
+        }
+
+        function confirmPayment() {
+            window.location.href = 'thank-you.html';
+        }
+
+        function copyAccount() {
+            const accNum = document.getElementById('acc-number').innerText;
+            navigator.clipboard.writeText(accNum).then(() => {
+                alert('Đã copy số tài khoản: ' + accNum);
+            });
+        }
     </script>
 </body>
 </html>
